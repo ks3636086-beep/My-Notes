@@ -1,0 +1,105 @@
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: #e5fbd6;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.splash-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.mynotes-svg-logo {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 16px 32px rgba(46, 96, 107, 0.14));
+}
+
+.splash-brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.splash-title {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #1f3c3e;
+}
+
+.splash-tagline {
+  font-size: 15.5px;
+  font-weight: 500;
+  color: #3f6a52;
+}
+
+.splash-loader-track {
+  margin-top: 12px;
+  width: 180px;
+  height: 4px;
+  border-radius: 99px;
+  background: rgba(31, 60, 62, 0.12);
+  overflow: hidden;
+}
+
+.splash-loader-fill {
+  width: 100%;
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #2e606b 0%, #5da152 100%);
+  transform-origin: left center;
+}
+
+/* Reusable In-App Loader */
+.app-loader-wrap {
+  min-height: 62vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 28px;
+  text-align: center;
+}
+
+.app-loader-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2e606b;
+}
+
+.app-loader-track {
+  width: 140px;
+  height: 4px;
+  border-radius: 99px;
+  background: #e7f6dc;
+  overflow: hidden;
+  position: relative;
+}
+
+.app-loader-bar {
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #2e606b 0%, #6eb556 100%);
+  animation: mynotesSlideLoader 1.2s ease-in-out infinite;
+}
+
+@keyframes mynotesSlideLoader {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}

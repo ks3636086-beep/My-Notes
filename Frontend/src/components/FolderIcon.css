@@ -1,0 +1,63 @@
+.folder-glyph {
+  position: relative;
+  width: 68px;
+  height: 58px;
+  flex-shrink: 0;
+  transition: transform var(--transition);
+}
+
+.folder-glyph-sm {
+  width: 44px;
+  height: 38px;
+}
+
+.folder-glyph-tab {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 46%;
+  height: 24%;
+  border-radius: 9px 9px 0 0;
+  background: var(--folder-dark);
+}
+
+.folder-glyph-sheet {
+  position: absolute;
+  top: 14%;
+  left: 7%;
+  right: 7%;
+  height: 28%;
+  background: #ffffff;
+  border-radius: 5px 5px 0 0;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.folder-glyph-body {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 76%;
+  border-radius: 12px;
+  background: linear-gradient(180deg, var(--folder-primary) 0%, var(--folder-dark) 125%);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 14px rgba(216, 149, 31, 0.22);
+}
+
+.folder-glyph-sm .folder-glyph-body {
+  border-radius: 9px;
+}
+
+.folder-glyph-monogram {
+  color: rgba(255, 255, 255, 0.96);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  user-select: none;
+}
+
+.folder-glyph-sm .folder-glyph-monogram {
+  font-size: 13px;
+}

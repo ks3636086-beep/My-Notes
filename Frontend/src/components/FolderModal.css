@@ -1,0 +1,47 @@
+.folder-modal-card {
+  max-width: 470px;
+}
+
+.folder-modal-form {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.folder-preview-strip {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 16px;
+  background: var(--bg-shell);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.folder-preview-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.folder-preview-sub {
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.btn-dark {
+  height: 38px;
+  padding: 0 18px;
+  border-radius: var(--radius-md);
+  background: var(--accent-dark);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 13.5px;
+  transition: background-color var(--transition);
+}
+
+.btn-dark:hover {
+  background: var(--accent-dark-hover);
+}
