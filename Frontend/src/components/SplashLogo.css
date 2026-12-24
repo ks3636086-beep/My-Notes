@@ -103,3 +103,19 @@
     transform: translateX(250%);
   }
 }
+
+@media (max-width: 600px) {
+  .splash-inner .mynotes-svg-logo {
+    width: 220px;
+    height: 190px;
+  }
+
+  .splash-title {
+    font-size: 28px;
+  }
+
+  .splash-tagline {
+    font-size: 13.5px;
+    padding: 0 20px;
+  }
+}

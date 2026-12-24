@@ -2,6 +2,9 @@
   position: relative;
   display: flex;
   flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   padding: 8px;
   border-radius: 18px;
   background: var(--bg-surface);
@@ -22,6 +25,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  min-width: 0;
   padding: 11px 12px;
   border-radius: 12px 12px 6px 6px;
 }
@@ -144,14 +148,17 @@
   position: relative;
   display: flex;
   flex-direction: column;
+  min-width: 0;
   padding: 2px 6px 4px;
   min-height: 126px;
 }
 
 .note-card-line {
   height: 40px;
-  display: flex;
-  align-items: center;
+  display: block;
+  line-height: 40px;
+  min-width: 0;
+  max-width: 100%;
   padding: 0 42px 0 8px;
   border-bottom: 1px solid var(--rule-line);
   font-size: 12.5px;
@@ -231,5 +238,24 @@
 
   .note-card-list .note-card-band {
     flex: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .note-card-time {
+    display: none;
+  }
+
+  .note-card-band {
+    padding: 10px 10px;
+  }
+
+  .note-card-title {
+    font-size: 13px;
+  }
+
+  .note-card-line {
+    font-size: 12px;
+    padding: 0 38px 0 6px;
   }
 }

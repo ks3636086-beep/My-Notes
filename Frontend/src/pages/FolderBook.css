@@ -428,18 +428,108 @@
   }
 
   .book-page {
-    min-height: 440px;
+    min-height: 430px;
     padding: 18px 20px 14px 32px;
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
+  .book-toolbar {
+    gap: 12px;
+  }
+
+  .book-toolbar-left {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .book-back-btn span {
+    display: none;
+  }
+
+  .book-back-btn {
+    padding: 0 10px;
+  }
+
+  .book-topic-title {
+    font-size: 18px;
+  }
+
+  .book-topic-sub {
+    max-width: 190px;
+  }
+
+  .book-toolbar-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .book-new-entry-btn {
+    margin-left: auto;
+  }
+
+  .book-cover-frame {
+    padding: 6px;
+    border-radius: 16px;
+  }
+
+  .book-spread {
+    border-radius: 11px;
+    min-height: 0;
+  }
+
+  .book-page {
+    min-height: 390px;
+    padding: 14px 12px 12px 24px;
+    background:
+      linear-gradient(
+        90deg,
+        transparent 14px,
+        rgba(235, 138, 128, 0.28) 14px,
+        rgba(235, 138, 128, 0.28) 15.5px,
+        transparent 15.5px
+      ),
+      var(--bg-paper);
+  }
+
+  .book-title-input {
+    font-size: 16px;
+  }
+
+  .book-line-row {
+    height: 36px;
+  }
+
+  .book-line-input {
+    font-size: 16px;
+  }
+
+  .book-action-btn {
+    height: 30px;
+    padding: 0 8px;
+  }
+
   .book-action-btn span {
     display: none;
   }
 
-  .book-topic-sub {
-    max-width: 200px;
+  .book-nav-bar {
+    gap: 8px;
+  }
+
+  .book-nav-btn {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .book-nav-btn span {
+    display: none;
+  }
+
+  .book-nav-indicator {
+    font-size: 12px;
+    text-align: center;
   }
 }
 
